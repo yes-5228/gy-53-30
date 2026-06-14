@@ -6,6 +6,7 @@ export const parkingApi = {
   getCards: () => http.get("/monthly-cards"),
   createCard: (payload) => http.post("/monthly-cards", payload),
   updateCard: (id, payload) => http.patch(`/monthly-cards/${id}`, payload),
+  batchImportCards: (payload) => http.post("/monthly-cards/batch", payload),
   getOrders: () => http.get("/parking/orders"),
   entry: (payload) => http.post("/parking/entry", payload),
   calculate: (payload) => http.post("/parking/calculate", payload),
